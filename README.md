@@ -116,6 +116,8 @@ bundle exec jekyll serve --host localhost --baseurl ""
 
 Open <http://localhost:4000>. Restart Jekyll after changing `_config.yml`. The deployment workflow uses Ruby 3.4 and the template uses Jekyll 4.4.
 
+If an older copy of this template fails with `cannot load such file -- bigdecimal`, add `gem "bigdecimal"` just below the Jekyll entry in `Gemfile`. Commit the change to your publishing branch. For a local preview, run `bundle install` and restart Jekyll.
+
 ## How deployment works
 
 The original Pages workflow builds the blog with Jekyll and supplies its base path automatically. You can also run it manually from the Actions tab. The same workflow also copies the generated site to the `gh-pages` branch. A separate cache cleanup workflow is available. There are no profile selectors or additional build scripts.
