@@ -9,7 +9,7 @@ github: [metadata]
 
 # Choose one installation method.
 # Remote theme: keep the release tag for reproducible builds.
-remote_theme: dieghernan/chulapa@v2.3.0
+remote_theme: dieghernan/chulapa@v2.4.0
 
 # Gem-based theme: remove remote_theme and add the gem to Gemfile.
 # theme: chulapa-jekyll
@@ -82,16 +82,17 @@ goatcounter             :
 # A.4. Search engines
 # Create a page with layout: search and a permalink matching landing_page.
 # Available free search engines:
-# - lunr https://lunrjs.com/
+# - minisearch: https://lucaong.github.io/minisearch/ (recommended, Chulapa v2.4.0)
+# - fusejs: https://fusejs.io/ (recommended)
+# - lunr https://lunrjs.com/ (only receives fixes)
 # - algolia v4 https://www.algolia.com/ - needs further configuration
 # - google custom search engine https://cse.google.es/
 # - simplesearch: https://github.com/christian-fei/Simple-Jekyll-Search
-# - fusejs: https://fusejs.io/
 search:
-  provider              : fusejs # Enable search: lunr, algolia, google, simplesearch or fusejs.
+  provider              : fusejs # Enable search: minisearch, fusejs, lunr, simplesearch, algolia or google.
   label                 : #default ["Search"] Text on navbar when search is enabled
   landing_page          : /search.html #default ["/search"] Link on navbar
-  maxwords              : #default [30] lunr simplesearch, fusejs only - May slow down your site build
+  maxwords              : #default [30] local providers only - May slow down your site build
   show_attrib           : #default ["true"] Show attributions/logo on search engine
   algolia_logo          : true # Check your plan's attribution requirements before hiding the logo.
 

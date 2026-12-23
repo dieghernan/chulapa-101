@@ -1,0 +1,5 @@
+# Alternative text for gallery and carousel images (image_alts).
+# Use the image path or URL exactly as you pass it to the gallery.
+/assets/img/madrid-at-night.jpg: Palacio de Cibeles illuminated against a dark blue sky, with a fountain and cars in the foreground
+/assets/img/gallery/madrid-paula-carrasco.jpg: Stone gateway of the Temple of Debod lit at dusk and reflected in the water
+/assets/img/gallery/madrid-david-monje.jpg: Crowd at sunset beside the Plaza de España metro sign

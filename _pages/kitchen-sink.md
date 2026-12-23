@@ -240,16 +240,17 @@ Madrid photographs by [Quique Olivar](https://unsplash.com/photos/CRMjqDZwxS4),
 ### Masonry gallery
 
 Select an image to open PhotoSwipe. Use the arrow keys to browse and press
-Escape to return to the gallery.
+Escape to return to the gallery. The descriptions of the photographs are in
+`_data/gallery_alts.yml`.
 
-{% include_cached snippets/masonry.html external=demo_photos photoswipe=true %}
+{% include_cached snippets/masonry.html external=demo_photos image_alts=site.data.gallery_alts photoswipe=true %}
 
 ### Carousel
 
 Use the previous and next controls to change slides, or open a slide to zoom
 in with PhotoSwipe.
 
-{% include_cached snippets/carousel.html external=demo_photos interval=0 controls=true indicators=true photoswipe=true %}
+{% include_cached snippets/carousel.html external=demo_photos image_alts=site.data.gallery_alts label="Madrid photographs" interval=0 controls=true indicators=true photoswipe=true %}
 
 ## Video
 
