@@ -49,6 +49,7 @@ The home page shows five posts per page. Change `paginate` in `_config.yml` to a
 _config.yml          Site settings and navigation
 _pages/              About, Kitchen Sink, archives, search and 404
 _posts/              Your blog posts
+_data/               Gallery image descriptions
 _includes/custom/    Optional HTML and script hooks
 assets/img/          Your images
 assets/css/          Optional custom.scss stylesheet
@@ -122,6 +123,6 @@ If an older copy of this template fails with `cannot load such file -- bigdecima
 
 The original Pages workflow builds the blog with Jekyll and supplies its base path automatically. You can also run it manually from the Actions tab. The same workflow also copies the generated site to the `gh-pages` branch. A separate cache cleanup workflow is available. There are no profile selectors or additional build scripts.
 
-The starter pins `remote_theme: dieghernan/chulapa@v2.3.0`. To update it,
+The starter pins `remote_theme: dieghernan/chulapa@v2.4.0`. To update it,
 change the tag in `_config.yml` and rebuild your site. The theme provides Atom,
-RSS and JSON Feed links on `/subscribe/`. [Upgrade checks](https://dieghernan.github.io/chulapa/docs/07-migration#upgrade-to-v230)
+RSS and JSON Feed links on `/subscribe/`. [Upgrade checks](https://dieghernan.github.io/chulapa/docs/07-migration#upgrade-to-v240)
