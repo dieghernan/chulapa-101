@@ -2,11 +2,11 @@
 <html lang="en-US">
 <head>
     <meta charset="utf-8">
-    <!-- Chulapa Jekyll Theme - v2.3.0 -->
+    <!-- Chulapa Jekyll Theme - v2.4.0 -->
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa -->
     <!-- Repo: https://github.com/dieghernan/chulapa -->
-    <!-- Page build 2026-12-11 -->
+    <!-- Page build 2026-12-23 -->
     <!-- Jekyll Version 4.4.1 -->
     <!-- Google structured data -->
     <script type="application/ld+json">
@@ -134,7 +134,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7/css/all.min.css">
-    <link rel="preload" href="/chulapa-101/assets/js/chulapa_script.js" as="script" >
+    <link rel="preload" href="/chulapa-101/assets/js/chulapa_script.min.js" as="script" >
     <link rel="preload" href="/chulapa-101/assets/fonts/Chulapa/Chulapa-Bold_vmod.otf" as="font" type="font/otf" crossorigin>
     <link rel="stylesheet" id="maincss" href="/chulapa-101/assets/css/main.css">
     <link rel="stylesheet" id="csshigh" href="/chulapa-101/assets/css/highlighter.css">
@@ -343,7 +343,7 @@
 </head>
 <body data-mermaid="true" class="d-flex flex-column" id="body">
 	<a class="sr-only sr-only-focusable chulapa-skip-link" href="#chulapa-content">Skip to content</a>
-	<nav class="navbar navbar-expand-md sticky-top navbar-chulapa" aria-label="primary-navigation">
+	<nav class="navbar navbar-expand-md sticky-top navbar-chulapa" aria-label="Primary navigation">
 	<div class="container-fluid mx-md-2">
 			<a class="navbar-brand font-weight-bold" href="https://dieghernan.github.io/chulapa-101/">Home</a><button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarToggler" aria-controls="navbarToggler" aria-expanded="false" aria-label="Toggle navigation">
 				<span class="navbar-toggler-icon"></span>
@@ -360,27 +360,69 @@
 					</li><li class="nav-item">
 						<a class="nav-link " href="https://dieghernan.github.io/chulapa-101/categories/">Categories</a>
 					</li><li class="nav-item">
-						<a class="nav-link " href="https://dieghernan.github.io/chulapa-101/search.html">
-							<i class="fa fa-search mr-1" aria-hidden="true"></i><span class="d-md-none" aria-hidden="true">Search</span><span class="sr-only">Search</span>
+						<a class="nav-link " href="https://dieghernan.github.io/chulapa-101/search.html"><svg class="chulapa-icon"
+     aria-hidden="true"
+     width="1.25em" height="1.25em" fill="currentColor"
+     viewBox="0 0 640 640">
+  <!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. -->
+ <path d="M480 272C480 317.9 465.1 360.3 440 394.7L566.6 521.4C579.1 533.9 579.1 554.2 566.6 566.7C554.1 579.2 533.8 579.2 521.3 566.7L394.7 440C360.3 465.1 317.9 480 272 480C157.1 480 64 386.9 64 272C64 157.1 157.1 64 272 64C386.9 64 480 157.1 480 272zM272 416C351.5 416 416 351.5 416 272C416 192.5 351.5 128 272 128C192.5 128 128 192.5 128 272C128 351.5 192.5 416 272 416z" />
+</svg><span class="d-md-none ml-1" aria-hidden="true">Search</span><span class="sr-only">Search</span>
 						</a>
 					</li>
 <li class="nav-item dropdown chulapa-theme-selector" hidden>
   <button type="button" class="nav-link dropdown-toggle chulapa-theme-toggle" id="chulapa-theme-classic" data-toggle="dropdown" aria-expanded="false" aria-label="Color theme: Light" title="Color theme: Light">
-    <i class="fas fa-sun" aria-hidden="true"></i>
+    <span class="chulapa-theme-icon" aria-hidden="true"><svg class="chulapa-icon"
+     aria-hidden="true"
+     width="1.25em" height="1.25em" fill="currentColor" data-icon-mode="light"
+     viewBox="0 0 640 640">
+  <!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. -->
+ <path d="M320 32C328.4 32 336.3 36.4 340.6 43.7L396.1 136.3L500.9 110C509.1 108 517.8 110.4 523.7 116.3C529.6 122.2 532 131 530 139.1L503.7 243.8L596.4 299.3C603.6 303.6 608.1 311.5 608.1 319.9C608.1 328.3 603.7 336.2 596.4 340.5L503.7 396.1L530 500.8C532 509 529.6 517.7 523.7 523.6C517.8 529.5 509 532 500.9 530L396.2 503.7L340.7 596.4C336.4 603.6 328.5 608.1 320.1 608.1C311.7 608.1 303.8 603.7 299.5 596.4L243.9 503.7L139.2 530C131 532 122.4 529.6 116.4 523.7C110.4 517.8 108 509 110 500.8L136.2 396.1L43.6 340.6C36.4 336.2 32 328.4 32 320C32 311.6 36.4 303.7 43.7 299.4L136.3 243.9L110 139.1C108 130.9 110.3 122.3 116.3 116.3C122.3 110.3 131 108 139.2 110L243.9 136.2L299.4 43.6L301.2 41C305.7 35.3 312.6 31.9 320 31.9zM320 176C240.5 176 176 240.5 176 320C176 399.5 240.5 464 320 464C399.5 464 464 399.5 464 320C464 240.5 399.5 176 320 176zM320 416C267 416 224 373 224 320C224 267 267 224 320 224C373 224 416 267 416 320C416 373 373 416 320 416z" />
+</svg><svg class="chulapa-icon"
+     aria-hidden="true"
+     width="1.25em" height="1.25em" fill="currentColor" data-icon-mode="dark"
+     viewBox="0 0 640 640">
+  <!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. -->
+ <path d="M320 64C178.6 64 64 178.6 64 320C64 461.4 178.6 576 320 576C388.8 576 451.3 548.8 497.3 504.6C504.6 497.6 506.7 486.7 502.6 477.5C498.5 468.3 488.9 462.6 478.8 463.4C473.9 463.8 469 464 464 464C362.4 464 280 381.6 280 280C280 207.9 321.5 145.4 382.1 115.2C391.2 110.7 396.4 100.9 395.2 90.8C394 80.7 386.6 72.5 376.7 70.3C358.4 66.2 339.4 64 320 64z" />
+</svg><svg class="chulapa-icon"
+     aria-hidden="true"
+     width="1.25em" height="1.25em" fill="currentColor" data-icon-mode="auto"
+     viewBox="0 0 640 640">
+  <!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. -->
+ <path d="M512 320C512 214 426 128 320 128L320 512C426 512 512 426 512 320zM64 320C64 178.6 178.6 64 320 64C461.4 64 576 178.6 576 320C576 461.4 461.4 576 320 576C178.6 576 64 461.4 64 320z" />
+</svg></span>
     <span class="chulapa-theme-label">Light</span>
   </button>
  <div class="dropdown-menu dropdown-menu-right" role="group" aria-labelledby="chulapa-theme-classic">
-    <button type="button" class="dropdown-item" data-theme-mode="light" aria-pressed="true"><i class="fas fa-sun mr-2" aria-hidden="true"></i>Light</button>
-    <button type="button" class="dropdown-item" data-theme-mode="dark" aria-pressed="false"><i class="fas fa-moon mr-2" aria-hidden="true"></i>Dark</button>
-    <button type="button" class="dropdown-item" data-theme-mode="auto" aria-pressed="false"><i class="fa fa-adjust mr-2" aria-hidden="true"></i>Auto</button>
+    <button type="button" class="dropdown-item" data-theme-mode="light" aria-pressed="true"><svg class="chulapa-icon mr-1"
+     aria-hidden="true"
+     width="1.25em" height="1.25em" fill="currentColor"
+     viewBox="0 0 640 640">
+  <!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. -->
+ <path d="M320 32C328.4 32 336.3 36.4 340.6 43.7L396.1 136.3L500.9 110C509.1 108 517.8 110.4 523.7 116.3C529.6 122.2 532 131 530 139.1L503.7 243.8L596.4 299.3C603.6 303.6 608.1 311.5 608.1 319.9C608.1 328.3 603.7 336.2 596.4 340.5L503.7 396.1L530 500.8C532 509 529.6 517.7 523.7 523.6C517.8 529.5 509 532 500.9 530L396.2 503.7L340.7 596.4C336.4 603.6 328.5 608.1 320.1 608.1C311.7 608.1 303.8 603.7 299.5 596.4L243.9 503.7L139.2 530C131 532 122.4 529.6 116.4 523.7C110.4 517.8 108 509 110 500.8L136.2 396.1L43.6 340.6C36.4 336.2 32 328.4 32 320C32 311.6 36.4 303.7 43.7 299.4L136.3 243.9L110 139.1C108 130.9 110.3 122.3 116.3 116.3C122.3 110.3 131 108 139.2 110L243.9 136.2L299.4 43.6L301.2 41C305.7 35.3 312.6 31.9 320 31.9zM320 176C240.5 176 176 240.5 176 320C176 399.5 240.5 464 320 464C399.5 464 464 399.5 464 320C464 240.5 399.5 176 320 176zM320 416C267 416 224 373 224 320C224 267 267 224 320 224C373 224 416 267 416 320C416 373 373 416 320 416z" />
+</svg>Light</button>
+    <button type="button" class="dropdown-item" data-theme-mode="dark" aria-pressed="false"><svg class="chulapa-icon mr-1"
+     aria-hidden="true"
+     width="1.25em" height="1.25em" fill="currentColor"
+     viewBox="0 0 640 640">
+  <!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. -->
+ <path d="M320 64C178.6 64 64 178.6 64 320C64 461.4 178.6 576 320 576C388.8 576 451.3 548.8 497.3 504.6C504.6 497.6 506.7 486.7 502.6 477.5C498.5 468.3 488.9 462.6 478.8 463.4C473.9 463.8 469 464 464 464C362.4 464 280 381.6 280 280C280 207.9 321.5 145.4 382.1 115.2C391.2 110.7 396.4 100.9 395.2 90.8C394 80.7 386.6 72.5 376.7 70.3C358.4 66.2 339.4 64 320 64z" />
+</svg>Dark</button>
+    <button type="button" class="dropdown-item" data-theme-mode="auto" aria-pressed="false"><svg class="chulapa-icon mr-1"
+     aria-hidden="true"
+     width="1.25em" height="1.25em" fill="currentColor"
+     viewBox="0 0 640 640">
+  <!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. -->
+ <path d="M512 320C512 214 426 128 320 128L320 512C426 512 512 426 512 320zM64 320C64 178.6 178.6 64 320 64C461.4 64 576 178.6 576 320C576 461.4 461.4 576 320 576C178.6 576 64 461.4 64 320z" />
+</svg>Auto</button>
  </div>
 </li>
 			</ul>
 			</div></div>
 </nav>
-			<div id="chulapa-content" tabindex="-1"></div><div class="h-entry d-flex flex-column flex-fill">
+			<div id="chulapa-content" tabindex="-1"></div>
+	<div class="h-entry d-flex flex-column flex-fill">
     <a class="u-url d-none" href="https://dieghernan.github.io/chulapa-101/kitchen-sink/">Invisible link to canonical for Microformats</a>
-    <img class="u-photo u-featured d-none" src="https://dieghernan.github.io/chulapa-101/assets/img/madrid-at-night.jpg" alt="Palacio de Cibeles illuminated after dark">
+    <img class="u-photo u-featured d-none" src="https://dieghernan.github.io/chulapa-101/assets/img/madrid-at-night.jpg" alt="Palacio de Cibeles illuminated after dark" loading="lazy">
 	<main class="d-flex flex-column flex-fill">
 	<header class="header-chulapa"><div class="container-lg mt-2">
        <div class="row">
@@ -392,9 +434,9 @@
 	</div>
 </header>
 	<div class="container-lg pb-3 flex-fill">
-<div class="row my-1">
+<div class="row my-1 pr-1 pr-lg-0">
 <div class="col-lg-5 offset-lg-2 col small">
- <nav aria-label="breadcrumb">
+ <nav aria-label="breadcrumb" class="chulapa-breadcrumb">
   <ol class="breadcrumb my-0 py-0 chulapa-bg-transparent pl-0" itemscope itemtype="https://schema.org/BreadcrumbList" itemid="https://dieghernan.github.io/chulapa-101/kitchen-sink/#breadcrumb">
             <li class="breadcrumb-item" itemprop="itemListElement" itemscope
           itemtype="https://schema.org/ListItem" itemid="https://dieghernan.github.io/chulapa-101/kitchen-sink/#breadcrumb-1"><a href="https://dieghernan.github.io/chulapa-101/" itemprop="item"><span itemprop="name">Home</span></a>
@@ -408,12 +450,12 @@
  </ol>
  </nav>
  </div>
-         <div class="col-lg-3 col-sm-4 col-3 text-right lead chulapaDateSocial">
-            <a  href="https://twitter.com/intent/tweet?url=https://dieghernan.github.io/chulapa-101/kitchen-sink/&text=Kitchen+Sink" title="Share on X" aria-label="Share on X" ><i class="fab fa-square-x-twitter fa-lg" aria-hidden="true"></i></a>
-            <a href="https://bsky.app/intent/compose?text=Kitchen%20Sink%20https://dieghernan.github.io/chulapa-101/kitchen-sink/" title="Share on Bluesky" aria-label="Share on Bluesky"><i class="fa-brands fa-square-bluesky fa-lg" aria-hidden="true"></i></a>
-            <a  class="d-none d-sm-inline" href="https://www.facebook.com/sharer.php?u=https://dieghernan.github.io/chulapa-101/kitchen-sink/" title="Share on Facebook" aria-label="Share on Facebook" ><i class="fab fa-facebook-square fa-lg" aria-hidden="true"></i></a>
-             <a  class="d-none d-sm-inline" href="https://api.whatsapp.com/send?&text=Kitchen+Sink%20https://dieghernan.github.io/chulapa-101/kitchen-sink/" title="Share on Whatsapp" aria-label="Share on Whatsapp" ><i class="fab fa-whatsapp-square fa-lg" aria-hidden="true"></i></a>
-         <a  class="d-none d-sm-inline" href="https://www.linkedin.com/shareArticle?url=https://dieghernan.github.io/chulapa-101/kitchen-sink/&title=Kitchen+Sink" title="Share on LinkedIn" aria-label="Share on LinkedIn"><i class="fab fa-linkedin fa-lg" aria-hidden="true"></i></a>
+         <div class="col-auto col-lg-3 lead chulapaDateSocial chulapa-share-links d-flex align-self-start flex-wrap justify-content-end mr-n1">
+            <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fdieghernan.github.io%2Fchulapa-101%2Fkitchen-sink%2F&amp;text=Kitchen+Sink" title="Share on X" aria-label="Share on X"><i class="fab fa-square-x-twitter fa-lg" aria-hidden="true"></i></a>
+            <a class="ml-1" href="https://bsky.app/intent/compose?text=Kitchen+Sink+https%3A%2F%2Fdieghernan.github.io%2Fchulapa-101%2Fkitchen-sink%2F" title="Share on Bluesky" aria-label="Share on Bluesky"><i class="fa-brands fa-square-bluesky fa-lg" aria-hidden="true"></i></a>
+            <a class="ml-1 d-none d-sm-inline" href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fdieghernan.github.io%2Fchulapa-101%2Fkitchen-sink%2F" title="Share on Facebook" aria-label="Share on Facebook"><i class="fab fa-facebook-square fa-lg" aria-hidden="true"></i></a>
+            <a class="ml-1 d-none d-sm-inline" href="https://api.whatsapp.com/send?text=Kitchen+Sink+https%3A%2F%2Fdieghernan.github.io%2Fchulapa-101%2Fkitchen-sink%2F" title="Share on WhatsApp" aria-label="Share on WhatsApp"><i class="fab fa-whatsapp-square fa-lg" aria-hidden="true"></i></a>
+            <a class="ml-1 d-none d-sm-inline" href="https://www.linkedin.com/shareArticle?url=https%3A%2F%2Fdieghernan.github.io%2Fchulapa-101%2Fkitchen-sink%2F&amp;title=Kitchen+Sink" title="Share on LinkedIn" aria-label="Share on LinkedIn"><i class="fab fa-linkedin fa-lg" aria-hidden="true"></i></a>
          </div></div>
 		<div class="row pt-2">
 			<aside class="col-lg-2 mt-lg-3 small"><div class="h-card p-author chulapa-post-author"><a class="u-url d-none" href="https://dieghernan.github.io/chulapa-101/kitchen-sink/#guest-author">Alex Rivera</a><div class="row d-flex align-items-center mb-2"><div class="col-9 col-lg-12 text-lg-center p-name">
@@ -429,7 +471,7 @@
 				</div>
 </aside>
 			<article id="maincontent" class="col-lg-8 mt-3">
-	<button type="button" class="btn btn-primary btn-sm rounded-right position-fixed chulapa-btn-sidebar bs-canvas-anim chulapa-btn-nofocus chulapa-fa-static" id='chulapa-sidetoc-toggle' onclick="openSideBar()" aria-label="Open Sidebar" aria-expanded="false" aria-controls="sideBar">
+	<button type="button" class="btn btn-primary btn-sm rounded-right position-fixed chulapa-btn-sidebar bs-canvas-anim chulapa-btn-nofocus chulapa-fa-static" id='chulapa-sidetoc-toggle' onclick="openSideBar()" aria-label="Open Sidebar" aria-expanded="false" aria-controls="sideBar" hidden>
 		<i class="fa-solid fa-plus"></i><span class="sr-only">Open Sidebar</span>
 	</button>
 	<div class="bs-canvas bs-canvas-anim bs-canvas-left position-fixed navbar-chulapa h-100" id='sideBar' aria-hidden="true" inert>
@@ -451,8 +493,7 @@ left edge of the page. Try the keyboard controls on the tabs, gallery and
 carousel, then open the BibTeX citation at the end.</p>
 <p>See the <a href="https://dieghernan.github.io/chulapa/demo/15-kitchen-sink">official Kitchen Sink</a>
 for more post features and the <a href="https://dieghernan.github.io/chulapa/docs/04-layouts">layout reference</a>
-for the available settings and version requirements.</p>
-<h2 id="tables-of-contents">Tables of contents</h2>
+for the available settings and version requirements.</p><h2 id="tables-of-contents" aria-label="Tables of contents">Tables of contents<a href="#tables-of-contents" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Tables of contents</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Choose <strong>Carousel</strong> in the in-page or sidebar index, then scroll to <strong>Video</strong>
 to see the current section update. The expandable index below is generated
 by <a href="https://dieghernan.github.io/chulapa/docs/58-content-toc">kramdown</a> from the same article.</p>
@@ -477,15 +518,14 @@ by <a href="https://dieghernan.github.io/chulapa/docs/58-content-toc">kramdown</
  </li>
  <li><a href="#video" id="markdown-toc-video">Video</a></li>
 </ul>
-</details>
-<h2 id="guest-author">Guest author</h2>
+</details><h2 id="guest-author" aria-label="Guest author">Guest author<a href="#guest-author" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Guest author</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Alex Rivera is a fictional guest author for this demo. The author card links
 back to this section. Open the <a href="#chulapa-citation-label">sample citation</a> to
-see how the theme formats the author, title and URL.</p>
-<h2 id="series-navigation">Series navigation</h2>
+see how the theme formats the author, title and URL.</p><h2 id="series-navigation" aria-label="Series navigation">Series navigation<a href="#series-navigation" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Series navigation</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Open <strong>Series index</strong> to see both pages in the starter tour. Select
 <strong>Previous</strong> to return to About. For setup, see
 <a href="https://dieghernan.github.io/chulapa/docs/04-layouts#series-navigation">Series navigation</a>.</p>
+<!-- chulapa-search-skip -->
 <div class="chulapa-series-indices chulapa-series-columns-1 small mb-3">
 <div class="chulapa-series">
 <div class="font-weight-bold">
@@ -504,7 +544,7 @@ see how the theme formats the author, title and URL.</p>
 </details>
 </div>
 </div>
-<h2 id="diagrams-equations-and-code">Diagrams, equations and code</h2><pre><code class="language-mermaid">flowchart LR
+<!-- /chulapa-search-skip --><h2 id="diagrams-equations-and-code" aria-label="Diagrams, equations and code">Diagrams, equations and code<a href="#diagrams-equations-and-code" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Diagrams, equations and code</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2><pre><code class="language-mermaid">flowchart LR
     accTitle: Publishing workflow
     accDescr: Draft a post, preview it, then publish it.
     Draft --&gt; Preview --&gt; Publish
@@ -514,16 +554,14 @@ see how the theme formats the author, title and URL.</p>
 <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">layout</span><span class="pi">:</span> <span class="s">default</span>
 <span class="na">show_toc</span><span class="pi">:</span> <span class="kc">true</span>
 <span class="na">mermaid</span><span class="pi">:</span> <span class="kc">true</span>
-</code></pre></div></div>
-<h2 id="callouts">Callouts</h2>
+</code></pre></div></div><h2 id="callouts" aria-label="Callouts">Callouts<a href="#callouts" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Callouts</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Use callouts to give publishing advice a clear purpose. Each type supplies its
 own heading and icon.</p>
 <p class="callout-note" role="note" aria-label="Note">The page preview uses your current draft.</p>
 <p class="callout-tip" role="note" aria-label="Tip">Open the preview on a narrow screen before publishing.</p>
 <p class="callout-warning" role="note" aria-label="Warning">Update internal links before you change a published URL.</p>
 <p class="callout-important" role="note" aria-label="Important">Remove private tokens from the files you publish.</p>
-<p class="callout-caution" role="note" aria-label="Caution">Save a copy of your working configuration before switching skins.</p>
-<h2 id="tabs">Tabs</h2>
+<p class="callout-caution" role="note" aria-label="Caution">Save a copy of your working configuration before switching skins.</p><h2 id="tabs" aria-label="Tabs">Tabs<a href="#tabs" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Tabs</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Switch between three stages of publishing an article. Use the arrow keys to
 move between tabs.</p>
 <div class="nav nav-tabs" role="tablist" aria-label="Publishing stages" id="kitchen-publishing-tabs">
@@ -565,10 +603,9 @@ move between tabs.</p>
     tab.click();
     tab.focus();
   });
-</script>
-<h2 id="tables">Tables</h2>
+</script><h2 id="tables" aria-label="Tables">Tables<a href="#tables" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Tables</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>A short table pairs each file with its purpose.</p>
-<table>
+<div class="table-responsive"><table>
 <thead>
    <tr>
      <th>File</th>
@@ -585,10 +622,10 @@ move between tabs.</p>
      <td>Home page</td>
    </tr>
  </tbody>
-</table>
+</table></div>
 <p>Align text to the left, status labels to the center and durations to the right
 so readers can scan each column.</p>
-<table>
+<div class="table-responsive"><table>
 <thead>
    <tr>
      <th style="text-align: left">Check</th>
@@ -613,8 +650,7 @@ so readers can scan each column.</p>
      <td style="text-align: right">4 min</td>
    </tr>
  </tbody>
-</table>
-<h2 id="blockquotes">Blockquotes</h2>
+</table></div><h2 id="blockquotes" aria-label="Blockquotes">Blockquotes<a href="#blockquotes" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Blockquotes</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>A blockquote sets a passage apart from the surrounding prose. Add a footer
 when the reader needs to know where the quotation came from.</p>
 <blockquote>
@@ -623,13 +659,11 @@ when the reader needs to know where the quotation came from.</p>
 <blockquote>
  <p class="mb-0">Check the preview with a keyboard before signing off.</p>
  <footer class="blockquote-footer">Alex Rivera, <cite>Sample editorial checklist</cite></footer>
-</blockquote>
-<h2 id="footnotes">Footnotes</h2>
+</blockquote><h2 id="footnotes" aria-label="Footnotes">Footnotes<a href="#footnotes" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Footnotes</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Keep short explanations in footnotes when they would interrupt the article.
 Follow a note number to read it, then use its backlink to return.</p>
 <p>Preview the draft locally,<sup id="fnref:preview"><a href="#fn:preview" class="footnote" rel="footnote" role="doc-noteref">1</a></sup> check its public URL after deployment,<sup id="fnref:canonical"><a href="#fn:canonical" class="footnote" rel="footnote" role="doc-noteref">2</a></sup>
-and sign off after a keyboard pass.<sup id="fnref:keyboard"><a href="#fn:keyboard" class="footnote" rel="footnote" role="doc-noteref">3</a></sup></p>
-<h2 id="lists">Lists</h2>
+and sign off after a keyboard pass.<sup id="fnref:keyboard"><a href="#fn:keyboard" class="footnote" rel="footnote" role="doc-noteref">3</a></sup></p><h2 id="lists" aria-label="Lists">Lists<a href="#lists" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Lists</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Use an ordered list when the sequence matters, and bullets when readers can
 work through the items independently. A definition list pairs terms with explanations.</p>
 <ol>
@@ -651,39 +685,36 @@ work through the items independently. A definition list pairs terms with explana
  <dd>An article still being edited.</dd>
  <dt>Preview</dt>
  <dd>A build you can inspect before publication.</dd>
-</dl>
-<h2 id="action-links">Action links</h2>
+</dl><h2 id="action-links" aria-label="Action links">Action links<a href="#action-links" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Action links</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Use button styles for links that lead to a clear action. Here the main action
 opens the starter guide, and the secondary links lead to supporting material.</p>
 <div class="d-flex flex-wrap">
   <a class="btn btn-primary mr-2 mb-2" href="https://dieghernan.github.io/chulapa/docs/00-start">Start a site</a>
   <a class="btn btn-secondary mr-2 mb-2" href="https://dieghernan.github.io/chulapa/demo">Browse demos</a>
   <a class="btn btn-outline-primary mb-2" href="#tables-of-contents">Back to the index</a>
-</div>
-<h2 id="image-galleries">Image galleries</h2>
+</div><h2 id="image-galleries" aria-label="Image galleries">Image galleries<a href="#image-galleries" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Image galleries</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Madrid photographs by <a href="https://unsplash.com/photos/CRMjqDZwxS4">Quique Olivar</a>,
 <a href="https://unsplash.com/photos/R30nnrR8j_o">Paula Carrasco</a> and
-<a href="https://unsplash.com/photos/YwrD58FfX9g">David Monje</a>, in display order.</p>
-<h3 id="masonry-gallery">Masonry gallery</h3>
+<a href="https://unsplash.com/photos/YwrD58FfX9g">David Monje</a>, in display order.</p><h3 id="masonry-gallery" aria-label="Masonry gallery">Masonry gallery<a href="#masonry-gallery" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Masonry gallery</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
 <p>Select an image to open PhotoSwipe. Use the arrow keys to browse and press
-Escape to return to the gallery.</p>
-<div class="chulapa-masonry mx-2 mt-2" data-photoswipe-gallery="masonry"><div itemscope="" itemtype="https://schema.org/ImageObject">
-<a class="chulapa-photoswipe-item d-block" href="https://dieghernan.github.io/chulapa-101/assets/img/madrid-at-night.jpg" aria-label="View image 1">
-  <img loading="lazy" class="chulapa-masonry-brick" src="https://dieghernan.github.io/chulapa-101/assets/img/madrid-at-night.jpg" alt="Masonry Item #1" itemprop="contentUrl" />
+Escape to return to the gallery. The descriptions of the photographs are in
+<code class="language-plaintext highlighter-rouge">_data/gallery_alts.yml</code>.</p>
+<div class="chulapa-masonry m-2" data-photoswipe-gallery="masonry"><div itemscope="" itemtype="https://schema.org/ImageObject">
+<a class="chulapa-photoswipe-item d-block" href="https://dieghernan.github.io/chulapa-101/assets/img/madrid-at-night.jpg" aria-label="View image 1: Palacio de Cibeles illuminated against a dark blue sky, with a fountain and cars in the foreground">
+  <img loading="lazy" class="chulapa-masonry-brick" src="https://dieghernan.github.io/chulapa-101/assets/img/madrid-at-night.jpg" alt="Palacio de Cibeles illuminated against a dark blue sky, with a fountain and cars in the foreground" itemprop="contentUrl" />
 </a>
  </div><div itemscope="" itemtype="https://schema.org/ImageObject">
-<a class="chulapa-photoswipe-item d-block" href="https://dieghernan.github.io/chulapa-101/assets/img/gallery/madrid-paula-carrasco.jpg" aria-label="View image 2">
-  <img loading="lazy" class="chulapa-masonry-brick" src="https://dieghernan.github.io/chulapa-101/assets/img/gallery/madrid-paula-carrasco.jpg" alt="Masonry Item #2" itemprop="contentUrl" />
+<a class="chulapa-photoswipe-item d-block" href="https://dieghernan.github.io/chulapa-101/assets/img/gallery/madrid-paula-carrasco.jpg" aria-label="View image 2: Stone gateway of the Temple of Debod lit at dusk and reflected in the water">
+  <img loading="lazy" class="chulapa-masonry-brick" src="https://dieghernan.github.io/chulapa-101/assets/img/gallery/madrid-paula-carrasco.jpg" alt="Stone gateway of the Temple of Debod lit at dusk and reflected in the water" itemprop="contentUrl" />
 </a>
  </div><div itemscope="" itemtype="https://schema.org/ImageObject">
-<a class="chulapa-photoswipe-item d-block" href="https://dieghernan.github.io/chulapa-101/assets/img/gallery/madrid-david-monje.jpg" aria-label="View image 3">
-  <img loading="lazy" class="chulapa-masonry-brick" src="https://dieghernan.github.io/chulapa-101/assets/img/gallery/madrid-david-monje.jpg" alt="Masonry Item #3" itemprop="contentUrl" />
+<a class="chulapa-photoswipe-item d-block" href="https://dieghernan.github.io/chulapa-101/assets/img/gallery/madrid-david-monje.jpg" aria-label="View image 3: Crowd at sunset beside the Plaza de España metro sign">
+  <img loading="lazy" class="chulapa-masonry-brick" src="https://dieghernan.github.io/chulapa-101/assets/img/gallery/madrid-david-monje.jpg" alt="Crowd at sunset beside the Plaza de España metro sign" itemprop="contentUrl" />
 </a>
- </div></div>
-<h3 id="carousel">Carousel</h3>
+ </div></div><h3 id="carousel" aria-label="Carousel">Carousel<a href="#carousel" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Carousel</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
 <p>Use the previous and next controls to change slides, or open a slide to zoom
 in with PhotoSwipe.</p>
-<div id="Carousel2478" class="carousel slide" data-chulapa-carousel="true" role="region" aria-roledescription="carousel" aria-label="Images" data-interval="0" data-photoswipe-gallery="carousel">
+<div id="Carousel2478" class="carousel slide" data-chulapa-carousel="true" role="region" aria-roledescription="carousel" aria-label="Madrid photographs" data-interval="0" data-photoswipe-gallery="carousel">
  <ol class="carousel-indicators">
 	 <li class="active"><button type="button" data-target="#Carousel2478" data-slide-to="0" aria-label="Show image 1" aria-current="true"></button></li>
 	 <li><button type="button" data-target="#Carousel2478" data-slide-to="1" aria-label="Show image 2"></button></li>
@@ -692,18 +723,18 @@ in with PhotoSwipe.</p>
   <button type="button" class="chulapa-carousel-toggle" aria-label="Pause slideshow" hidden=""><span class="chulapa-carousel-symbol" aria-hidden="true"><i class="fa fas fa-pause"></i><span class="chulapa-carousel-fallback">Ⅱ</span></span></button>
  <div class="carousel-inner" aria-live="polite" aria-atomic="false">
        <div class="carousel-item active" role="group" aria-roledescription="slide" aria-label="Image 1 of 3" itemscope="" itemtype="https://schema.org/ImageObject">
-<a class="chulapa-photoswipe-item d-block" href="https://dieghernan.github.io/chulapa-101/assets/img/madrid-at-night.jpg" aria-label="View image 1">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa-101/assets/img/madrid-at-night.jpg" alt="Carousel Item #1" itemprop="contentUrl" />
+<a class="chulapa-photoswipe-item d-block" href="https://dieghernan.github.io/chulapa-101/assets/img/madrid-at-night.jpg" aria-label="View image 1: Palacio de Cibeles illuminated against a dark blue sky, with a fountain and cars in the foreground">
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa-101/assets/img/madrid-at-night.jpg" alt="Palacio de Cibeles illuminated against a dark blue sky, with a fountain and cars in the foreground" itemprop="contentUrl" />
 </a>
 	</div>
        <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 2 of 3" itemscope="" itemtype="https://schema.org/ImageObject">
-<a class="chulapa-photoswipe-item d-block" href="https://dieghernan.github.io/chulapa-101/assets/img/gallery/madrid-paula-carrasco.jpg" aria-label="View image 2">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa-101/assets/img/gallery/madrid-paula-carrasco.jpg" alt="Carousel Item #2" itemprop="contentUrl" />
+<a class="chulapa-photoswipe-item d-block" href="https://dieghernan.github.io/chulapa-101/assets/img/gallery/madrid-paula-carrasco.jpg" aria-label="View image 2: Stone gateway of the Temple of Debod lit at dusk and reflected in the water">
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa-101/assets/img/gallery/madrid-paula-carrasco.jpg" alt="Stone gateway of the Temple of Debod lit at dusk and reflected in the water" itemprop="contentUrl" />
 </a>
 	</div>
        <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 3 of 3" itemscope="" itemtype="https://schema.org/ImageObject">
-<a class="chulapa-photoswipe-item d-block" href="https://dieghernan.github.io/chulapa-101/assets/img/gallery/madrid-david-monje.jpg" aria-label="View image 3">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa-101/assets/img/gallery/madrid-david-monje.jpg" alt="Carousel Item #3" itemprop="contentUrl" />
+<a class="chulapa-photoswipe-item d-block" href="https://dieghernan.github.io/chulapa-101/assets/img/gallery/madrid-david-monje.jpg" aria-label="View image 3: Crowd at sunset beside the Plaza de España metro sign">
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa-101/assets/img/gallery/madrid-david-monje.jpg" alt="Crowd at sunset beside the Plaza de España metro sign" itemprop="contentUrl" />
 </a>
 	</div></div>
   <button type="button" class="carousel-control-prev" data-target="#Carousel2478" data-slide="prev">
@@ -714,8 +745,7 @@ in with PhotoSwipe.</p>
     <span class="carousel-control-next-icon" aria-hidden="true"></span>
     <span class="sr-only">Next</span>
   </button></div>
-<script type="module" src="/chulapa-101/assets/js/chulapa_carousel.js"></script>
-<h2 id="video">Video</h2>
+<script type="module" src="/chulapa-101/assets/js/chulapa_carousel.js"></script><h2 id="video" aria-label="Video">Video<a href="#video" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Video</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>This sample clip from the theme documentation shows a lagoon from above.</p>
 <div class="embed-responsive embed-responsive-16by9 my-2 chulapa-rounded-lg" itemscope="" itemtype="https://schema.org/VideoObject" itemid="https://dieghernan.github.io/chulapa/assets/mp4/sample.mp4#video">
 <meta itemprop="name" content="Aerial lagoon sample" /><meta itemprop="uploadDate" content="2021-08-20T15:24:34+02:00" /><link itemprop="thumbnailUrl" href="https://dieghernan.github.io/chulapa/assets/mp4/sample-thumbnail.jpg" />
@@ -803,7 +833,7 @@ in with PhotoSwipe.</p>
 	  <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
   <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js" integrity="sha384-+sLIOodYLS7CIrQpBjl+C7nPvqq+FbNUBDunl/OZv93DB7Ln/533i8e/mZXLi/P+" crossorigin="anonymous"></script>
-	<script src="/chulapa-101/assets/js/chulapa_script.js"></script>
+  <script src="/chulapa-101/assets/js/chulapa_script.min.js"></script>
 	<script type="module" src="/chulapa-101/assets/js/chulapa_mermaid.js"></script>
 	<script type="module" src="/chulapa-101/assets/js/chulapa_photoswipe.js"></script>
 	<!-- start custom scripts to be placed at the bottom of the page -->
