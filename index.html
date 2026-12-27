@@ -11,22 +11,67 @@ the way. I write to remember the details and make room for the next idea.</p>
 
 {% include_cached components/indexcards.html cacheddocs=paginator.posts cachedlimit=site.paginate %}
 
-{% if paginator.total_pages > 1 %}
-<nav aria-label="Blog pages" class="mt-4">
-  <ul class="pagination justify-content-center">
-    {% if paginator.previous_page %}
-    <li class="page-item">
-      <a class="page-link" href="{{ paginator.previous_page_path | relative_url }}" rel="prev">Previous</a>
-    </li>
-    {% endif %}
-    <li class="page-item disabled">
-      <span class="page-link" aria-current="page">Page {{ paginator.page }} of {{ paginator.total_pages }}</span>
-    </li>
-    {% if paginator.next_page %}
-    <li class="page-item">
-      <a class="page-link" href="{{ paginator.next_page_path | relative_url }}" rel="next">Next</a>
-    </li>
-    {% endif %}
-  </ul>
-</nav>
-{% endif %}
+{%- assign max_per_page = site.paginator_maxnum |
+                         default: 3 | at_least: 2 |
+                         at_most : paginator.total_pages -%}
+
+{%- assign prelast = paginator.total_pages | minus: 1 -%}
+
+{%- if paginator.page < max_per_page -%}
+  {%- assign init= 1 -%}
+  {%- assign end= max_per_page -%}
+{%- elsif paginator.page == paginator.total_pages  -%}
+  {%- assign init= paginator.total_pages |
+                          minus: max_per_page | plus: 1 -%}
+  {%- assign end= paginator.total_pages -%}
+{%- else -%}
+  {%- assign init= paginator.page | minus: max_per_page | plus: 2 -%}
+  {%- assign end= paginator.page | plus: 1 -%}
+{%- endif -%}
+{%- if paginator.total_pages > 1 -%}
+	{%- if paginator.page == 1 -%}
+		{%- assign prevclass = "invisible" -%}
+		{%- assign firstclass = "invisible" -%}
+     {%- elsif paginator.page == paginator.total_pages -%}
+		{%- assign nextclass = "invisible" -%}
+		{%- assign lastclass ="invisible" -%}
+	{%- elsif paginator.page == 2 -%}
+			{%- assign firstclass = "invisible" -%}
+	{%- elsif paginator.page == prelast -%}
+			{%- assign lastclass ="invisible" -%}
+    {%- else -%}
+	{%- endif -%}
+	            <nav aria-label="Blog pages" class="container-lg mt-4 chulapa-pagination text-center">
+                <ul class="col-md-8 offset-md-2 pagination justify-content-around ">
+                    <li class="page-item {{ firstclass }} ">
+                        <a class="page-link border-0 px-3 px-sm-4" href="{{- site.paginate_path | relative_url | replace: '/page:num/', '/' -}}">
+                            <i class="fa fa-step-backward" aria-hidden="true"></i><span class="sr-only">First</span>
+                        </a>
+                    </li>
+                    <li class="page-item {{ prevclass }}">
+                        <a class="page-link border-0 px-3 px-sm-4" href="{{- paginator.previous_page_path | relative_url -}}">
+                            <i class="fa fa-chevron-left" aria-hidden="true"></i><span class="sr-only">Previous</span>
+                        </a>
+                    </li>
+                    <li class="d-flex flex-grow-1">
+                    <ul class="list-unstyled d-flex flex-grow-1 justify-content-center chulapa-pagination-inner">
+                      {% for num in (init..end) -%}
+
+                        <li class="page-item {% if num== paginator.page %} active {%- endif -%}">
+                          <a class="page-link border-0 rounded-0"{% if num == paginator.page %} aria-current="page"{% endif %} href="{%- if num == 1 -%}{{- site.paginate_path | relative_url | replace: '/page:num/', '/' -}}
+                          {%- else  -%}{{- site.paginate_path | relative_url | replace: ':num', num -}}{%- endif -%}
+                          ">{{- num -}}</a></li>
+                      {%- endfor %}
+                    </ul>
+                    </li>
+                    <li class="page-item {{ nextclass }}">
+                        <a class="page-link border-0 px-3 px-sm-4" href="{{- paginator.next_page_path | relative_url -}}">
+                            <i class="fa fa-chevron-right" aria-hidden="true"></i><span class="sr-only">Next</span></a>
+                    </li>
+                    <li class="page-item {{ lastclass }}">
+                        <a class="page-link border-0 px-3 px-sm-4" href="{{- site.paginate_path | relative_url | replace: ':num', paginator.total_pages -}}">
+                            <i class="fa fa-step-forward" aria-hidden="true"></i><span class="sr-only">Last</span></a>
+                    </li>
+                </ul>
+            </nav>
+{%- endif %}
